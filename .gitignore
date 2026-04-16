@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+build/
+dist/
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Django
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+local_settings.py
+
+# Configurations production / déploiement
+prod.env.yaml
+prod.env.staging.yaml
+*.dump
+service-account*.json
+gcp-credentials*.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+*.log
+logs/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Outils
+.mypy_cache/
+.ruff_cache/
+
+# Captures d'écran de dev
+Capture*
+screenshot*.png

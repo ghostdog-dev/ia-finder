@@ -1,0 +1,675 @@
+[
+{
+  "model": "cms.siteglobalcontent",
+  "pk": 1,
+  "fields": {
+    "site_name": "chatgpt.fr",
+    "site_tagline": "Bibliothèque d'outils IA",
+    "footer_description": "Votre plateforme de référence pour découvrir, comparer et maîtriser les meilleurs outils d'intelligence artificielle.",
+    "copyright_text": "© 2026 IA Finder. Tous droits réservés. Propulsé par l'intelligence artificielle.",
+    "disclaimer_text": "Site éducatif/informatif indépendant – Non affilié à OpenAI/ChatGPT.",
+    "contact_email": "contact@chatgpt.fr"
+  }
+},
+{
+  "model": "cms.homepagecontent",
+  "pk": 1,
+  "fields": {
+    "hero_title": "ChatGPT, Gemini, Grok... et bien plus encore.",
+    "hero_subtitle": "Découvrez les meilleurs outils IA gratuitement en français et apprenez à les maîtriser en 30 jours seulement.",
+    "hero_bullets": [
+      "Découvrez les meilleurs outils IA en français (texte, image, audio, vidéo...)",
+      "Apprenez à bien s'en servir pas à pas avec une formation guidée en 30 jours.",
+      "Gardez une vue d'ensemble grâce à IA Finder pour ne pas se perdre dans la jungle des outils."
+    ],
+    "hero_cta_primary_label": "Explorer les outils IA",
+    "hero_cta_secondary_label": "Rejoindre la formation IA 30 jours",
+    "hero_user_badge": "200 000+ UTILISATEURS",
+    "hero_supporting_text": "Accès gratuitement, paiement unique, accès à vie...",
+    "hero_right_card_title": "Outils IA",
+    "hero_right_card_subtitle": "Retrouvez les incontournables (et leurs alternatives) en français",
+    "hero_right_card_description": "Comparez, filtrez, et trouvez les meilleurs IA pour votre usage...",
+    "trust_bar_label": "Ils nous ont fait confiance :",
+    "how_it_works_title": "Comment ça marche (simple et rapide)",
+    "how_it_works_description": "Vous explorez les outils, vous suivez la méthode 30 jours, et vous appliquez sur des cas concrets (clients, leads, ventes, automatisation).",
+    "formation_preview_title": "Formation IA · Maîtriser l'IA en 30 jours",
+    "formation_preview_description": "Une formation concrète pour utiliser ChatGPT, Gemini, Grok, Claude... dans votre quotidien : contenu, prospection, automatisation, organisation.",
+    "formation_preview_program_title": "Maîtrisez l'IA sans jargon technique, en moins de 30 jours.",
+    "formation_preview_program_description": "Chaque jour, un module court et actionnable pour intégrer l'IA dans votre activité : écrire plus vite, trouver des idées, structurer des offres, répondre à vos clients, et tester les bons outils sans y passer des heures.",
+    "formation_preview_features": [
+      "30 modules progressifs, pensés pour les pros (freelances, salariés, dirigeants, créateurs).",
+      "Des modèles de prompts prêts à l'emploi pour ChatGPT, Gemini, Grok, Claude & co.",
+      "Focus usages concrets : TikTok, YouTube, email, blog, Amazon, tunnel de vente, service client...",
+      "IA Finder complet inclus pour retrouver et organiser les outils qui vous font gagner du temps."
+    ],
+    "formation_preview_price": "49,90 €",
+    "formation_preview_original_price": "99,00 €",
+    "formation_preview_discount_label": "-50% Lancement",
+    "formation_preview_cta_label": "Accéder immédiatement à la formation",
+    "formation_preview_disclaimer": "Paiement unique. Aucun abonnement. Accès garanti même si les outils évoluent. Formation mise à jour régulièrement.",
+    "ia_finder_preview_title": "IA Finder · Bibliothèque d'outils IA",
+    "ia_finder_preview_description": "Explorez les meilleurs outils IA en français avec des fiches claires : captures d'écran, cas d'usage, prix indicatifs et lien direct. IA Finder vous évite d'ouvrir 20 onglets.",
+    "ia_finder_preview_footer_text": "IA Finder est accessible gratuitement pour explorer les outils. En rejoignant la formation, vous débloquez une utilisation guidée des outils, des prompts prêts à l'emploi et un plan d'action sur 30 jours.",
+    "guides_title": "Guides & ressources pour utiliser l'IA au quotidien",
+    "guides_description": "Des guides pratiques : prompts, méthodes, checklists et bonnes pratiques pour gagner du temps et éviter les pièges.",
+    "final_cta_title": "Prêt à passer de la curiosité à l'action ?",
+    "final_cta_description": "Explorez les outils IA pour voir ce qui existe, puis suivez la formation 30 jours pour les intégrer réellement dans votre quotidien pro.",
+    "final_cta_button_label": "Rejoindre la formation IA 30 jours · 49,90 €",
+    "meta_title": "IA Finder - Découvrez les meilleurs outils d'intelligence artificielle",
+    "meta_description": "Explorez gratuitement les meilleurs outils IA en français. Comparez, filtrez et choisissez parmi 123+ solutions d'intelligence artificielle pour booster votre productivité.",
+    "hero_spotlight_tools": [],
+    "ia_finder_preview_tools": [],
+    "alternatives_preview_tools": []
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 1,
+  "fields": {
+    "name": "Sarah",
+    "role": "Freelance · contenus",
+    "quote": "Je pensais déjà 'connaître' ChatGPT... en fait je faisais n'importe quoi. La, j'ai une méthode et des prompts qui collent à mon business.",
+    "stars": 5,
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 2,
+  "fields": {
+    "name": "Mehdi",
+    "role": "Indépendant · services",
+    "quote": "Le bloc leads/tunnel m'a débloqué. J'ai structuré mon offre, créé un lead magnet, et j'ai enfin des demandes qualifiées.",
+    "stars": 5,
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 3,
+  "fields": {
+    "name": "Julie",
+    "role": "Créatrice",
+    "quote": "C'est concret. Chaque jour je fais 20-30 min et j'applique. Résultat : j'écris plus vite + je publie plus régulièrement.",
+    "stars": 5,
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 4,
+  "fields": {
+    "name": "Thomas",
+    "role": "Salarié · marketing",
+    "quote": "J'ai aimé que ça marche avec Gemini et Claude aussi. Pas besoin d'être 'tech', c'est juste bien expliqué.",
+    "stars": 5,
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 5,
+  "fields": {
+    "name": "Ines",
+    "role": "E-commerce",
+    "quote": "La partie vente/copywriting est sous-cotée. J'ai repris mes arguments, mes objections, et mes pages — conversion en hausse.",
+    "stars": 5,
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.hometestimonial",
+  "pk": 6,
+  "fields": {
+    "name": "Romain",
+    "role": "Entrepreneur",
+    "quote": "Les modèles + checklists font gagner un temps énorme. Et IA Finder m'aide à garder une 'bibliothèque' propre.",
+    "stars": 5,
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homeguidecard",
+  "pk": 1,
+  "fields": {
+    "category": "Prompting",
+    "title": "Comment briefer une IA pour obtenir de vrais résultats ?",
+    "description": "Une méthode simple pour éviter les réponses floues : contexte, objectif, contraintes, format, exemples.",
+    "read_time": "6 min",
+    "link": "/blog",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homeguidecard",
+  "pk": 2,
+  "fields": {
+    "category": "Business",
+    "title": "Lead magnet + séquence email : le combo qui convertit",
+    "description": "Structure, exemples et checklist pour mettre en place un système simple qui transforme le trafic en contacts qualifiés.",
+    "read_time": "8 min",
+    "link": "/blog",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homeguidecard",
+  "pk": 3,
+  "fields": {
+    "category": "Productivité",
+    "title": "Organiser ses outils IA : bibliothèque, favoris, workflows",
+    "description": "La méthode pour ne plus se disperser : trier, enregistrer, réutiliser et standardiser les meilleurs prompts.",
+    "read_time": "7 min",
+    "link": "/blog",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homehowitworksstep",
+  "pk": 1,
+  "fields": {
+    "title": "Choisissez le bon outil",
+    "description": "IA Finder vous aide à comparer rapidement (texte, image, audio, productivité, business) et à trouver le meilleur outil qui s'adapte à votre besoin.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homehowitworksstep",
+  "pk": 2,
+  "fields": {
+    "title": "Appliquez la méthode 30 jours",
+    "description": "Un module court et actionnable pour intégrer les Prompts, classification et mise en œuvre pratique dans vos projets.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.homehowitworksstep",
+  "pk": 3,
+  "fields": {
+    "title": "Obtenez des résultats mesurables",
+    "description": "Plus de productivité, plus de ventes, des outils tels que les mails, les offres, un système optimisé grâce à l'IA.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationpagecontent",
+  "pk": 1,
+  "fields": {
+    "hero_title": "Maîtrisez l'intelligence artificielle à 100% en 30 jours seulement.",
+    "hero_subtitle": "Une formation IA ultra-pratique, orientée business, pour utiliser ChatGPT, Gemini, Grok, Claude... dans votre quotidien : productivité, contenu, leads, ventes et automatisation.",
+    "hero_bullets": [
+      "30 modules actionnables + modèles prêts à l'emploi (prompts, scripts, checklists).",
+      "5 blocs progressifs : bases → contenu → leads → ventes → automatisation.",
+      "Compatible multi-IA : vous appliquez la méthode sur ChatGPT, Gemini, Grok, Claude & co."
+    ],
+    "hero_cta_label": "Rejoindre la formation — 49,90 €",
+    "hero_user_stats": [
+      "+200 000 utilisateurs",
+      "Paiement unique",
+      "Mises à jour incluses",
+      "Accès à vie"
+    ],
+    "price": "49,90 €",
+    "original_price": "99 €",
+    "discount_badge": "-50% LANCEMENT",
+    "security_text": "Paiement sécurisé. Aucun abonnement.",
+    "hero_features_labels": [
+      "Paiement unique",
+      "Accès à vie",
+      "ChatGPT / Gemini / Grok",
+      "Mises à jour incluses"
+    ],
+    "target_title": "À qui s'adresse cette formation IA ?",
+    "target_description": "Pas besoin d'être \"expert\". Le programme est conçu pour tous les niveaux et garantit des résultats concrets.",
+    "program_title": "Le programme complet = 30 jours, 5 phases, des résultats visibles",
+    "program_description": "Chaque bloc est pensé comme un sprint : vous repartez avec des livrables réellement utilisables.",
+    "pricing_title": "Une offre simple : paiement unique, accès à vie",
+    "pricing_description": "Un seul récit et c'est parti. En quelques heures gagnées par semaine, suffit à rentabiliser les 49,90 €.",
+    "what_you_get_title": "Concrètement, ce que tu obtiens",
+    "what_you_get_description": "Des modules courts, des modèles réutilisables et une méthode claire pour appliquer l'IA immédiatement.",
+    "what_you_get_gains": [
+      "Une méthode structurée en 5 blocs × 30 jours.",
+      "Une bibliothèque de modèles et prompts utilisables.",
+      "Une compétence IA valorisable (clients, carrière, business).",
+      "Un accès à vie + mises à jour incluses."
+    ],
+    "what_you_get_avoids": [
+      "Scroller des heures sans jamais appliquer.",
+      "Copier des prompts \"au hasard\" qui ne collent pas à ton contexte.",
+      "Remettre l'IA à plus tard alors que le marché avance."
+    ],
+    "faq_title": "FAQ / Questions fréquentes",
+    "faq_description": "Réponses aux questions classiques pour décider vite et en connaissance.",
+    "final_cta_title": "Décider maintenant, c'est gagner du temps plus tôt.",
+    "final_cta_description": "En 30 jours, tu mets en place un système de veille : productivité, contenu, leads, ventes et automatisation. L'IA ne remplace pas ton expertise — elle amplifie ton impact.",
+    "final_cta_button_label": "Rejoindre la formation",
+    "meta_title": "Formation - Maîtrisez l'IA en 30 jours | ChatGPT.fr",
+    "meta_description": "Accédez à la formation et apprenez à utiliser l'IA en seulement 30 jours."
+  }
+},
+{
+  "model": "cms.formationtargetaudience",
+  "pk": 1,
+  "fields": {
+    "icon_name": "Briefcase",
+    "title": "Freelances & indépendants",
+    "description": "Vous voulez aller plus vite, produire du contenu en continu, automatiser la prospection et vos tâches clients.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtargetaudience",
+  "pk": 2,
+  "fields": {
+    "icon_name": "Building2",
+    "title": "Entrepreneurs & dirigeants",
+    "description": "Vous cherchez à intégrer l'IA pour scaler vos process, créer des offres, documenter vos process et déléguer à l'IA.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtargetaudience",
+  "pk": 3,
+  "fields": {
+    "icon_name": "Palette",
+    "title": "Salariés & créateurs",
+    "description": "Vous êtes créateur, artiste, scénariste, rédacteur, développeur, coach — vous voulez l'IA pour créer mieux, plus vite.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtimelinephase",
+  "pk": 1,
+  "fields": {
+    "days": "J1-7",
+    "color": "border-blue-500/30",
+    "dot_color": "bg-blue-500",
+    "title": "Bases solides + productivité explosive",
+    "description": "On pose les fondations et on installe le \"setup IA\" qu'il te faut.",
+    "badges": [
+      {
+        "label": "Prompts",
+        "detail": "Structures"
+      },
+      {
+        "label": "Setup IA",
+        "detail": "Optimisé"
+      }
+    ],
+    "bullets": [
+      "Comprendre et te faire comprendre par l'IA sans confusion inutile.",
+      "Créer des prompts \"parfaits\" pour des réponses actionnables.",
+      "Mettre en place une organisation (templates, docs, checklists).",
+      "Utiliser l'IA pour idéer, prioriser et exécuter."
+    ],
+    "link_label": "Compétences validées",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtimelinephase",
+  "pk": 2,
+  "fields": {
+    "days": "J8-14",
+    "color": "border-cyan-500/30",
+    "dot_color": "bg-cyan-500",
+    "title": "Création de contenu ultra-rapide & multicanal",
+    "description": "Transformer une idée en contenus adaptés à LinkedIn, TikTok, YouTube, newsletters...",
+    "badges": [
+      {
+        "label": "Posts",
+        "detail": "Scripts courts"
+      },
+      {
+        "label": "Emails",
+        "detail": "Séquences"
+      },
+      {
+        "label": "Vidéos",
+        "detail": "Scripts long"
+      },
+      {
+        "label": "Visuels",
+        "detail": "IA images"
+      }
+    ],
+    "bullets": [
+      "Rédiger, filmer et repérer du contenu différenciant.",
+      "Scripts vidéo (TikTok/Reel/YouTube) en quelques minutes.",
+      "Séquences email & newsletters sans prise de tête.",
+      "Visuels IA : canva/midj, infographies, carrousels."
+    ],
+    "link_label": "Livrables prêts",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtimelinephase",
+  "pk": 3,
+  "fields": {
+    "days": "J15-21",
+    "color": "border-indigo-500/30",
+    "dot_color": "bg-indigo-500",
+    "title": "Génération de leads & tunnels qui convertissent",
+    "description": "Connecter ton offre au marché, qualifier les leads.",
+    "badges": [
+      {
+        "label": "Lead magnet",
+        "detail": "Templates"
+      },
+      {
+        "label": "Page capture",
+        "detail": "Optimisée"
+      },
+      {
+        "label": "Emails",
+        "detail": "Séquences"
+      }
+    ],
+    "bullets": [
+      "Créer des lead magnets (guides, checklists, mini formations).",
+      "Pages de capture + copywriting orienté conversion.",
+      "Séquences emails de bienvenue & d'offre exclusive.",
+      "Prospection froide : scripts + variantes + relances."
+    ],
+    "link_label": "Tunnel en place",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtimelinephase",
+  "pk": 4,
+  "fields": {
+    "days": "J22-27",
+    "color": "border-emerald-500/30",
+    "dot_color": "bg-emerald-500",
+    "title": "Ventes & closing",
+    "description": "Optimiser ton offre, tes messages et tes pages.",
+    "badges": [
+      {
+        "label": "Arguments",
+        "detail": "Structurés"
+      },
+      {
+        "label": "Objections",
+        "detail": "Traitées"
+      },
+      {
+        "label": "Ads",
+        "detail": "Scripts"
+      },
+      {
+        "label": "Scripts",
+        "detail": "Closing"
+      }
+    ],
+    "bullets": [
+      "Argumentaires béton : Création / FABA / angles + variantes.",
+      "Scripts de closing & réponses aux objections.",
+      "Identifier les frictions et corriger ton offre."
+    ],
+    "link_label": "Conversions",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtimelinephase",
+  "pk": 5,
+  "fields": {
+    "days": "J28-30",
+    "color": "border-green-500/30",
+    "dot_color": "bg-green-500",
+    "title": "Scaling & automatisation",
+    "description": "Mettre en place un système scalable.",
+    "badges": [
+      {
+        "label": "CRM",
+        "detail": "Centralisé"
+      },
+      {
+        "label": "Tracking",
+        "detail": "KPI"
+      },
+      {
+        "label": "Automatisations",
+        "detail": "Workflows"
+      }
+    ],
+    "bullets": [
+      "CRM + suivi conversions/leads/pipelines en auto.",
+      "Tracking revenus, chiffre, marges & finances.",
+      "Workflows IA pour affûter le suivi automatique.",
+      "Plan 90 jours pour garder le rythme après la formation."
+    ],
+    "link_label": "Système en place",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 1,
+  "fields": {
+    "name": "Mathieu R.",
+    "role": "Freelance SEO / copywriter",
+    "quote": "Franchement, la formation m'a ouvert les yeux. Je structure mes prompts autrement, le contenu part 4x plus vite.",
+    "stars": 5,
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 2,
+  "fields": {
+    "name": "Lucie M.",
+    "role": "Consultante marketing digital",
+    "quote": "J'avais déjà testé ChatGPT mais sans méthode. Cette formation m'a donné un vrai cadre. J'ai trouvé des leads en 3 jours.",
+    "stars": 5,
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 3,
+  "fields": {
+    "name": "Karim B.",
+    "role": "Fondateur d'une agence e-commerce",
+    "quote": "En tant que dirigeant, je n'avais pas le temps de me former. Là, 30 minutes par jour, c'est net et précis.",
+    "stars": 5,
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 4,
+  "fields": {
+    "name": "Sandra L.",
+    "role": "Coach bien-être",
+    "quote": "Je partais de zéro. En 1 semaine j'avais déjà une newsletter, un lead magnet et une page de capture.",
+    "stars": 5,
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 5,
+  "fields": {
+    "name": "Thomas D.",
+    "role": "Développeur freelance",
+    "quote": "J'ai tout testé. Udemy, YouTube gratos... Rien à voir. Ici c'est actionnable dès la fin du module.",
+    "stars": 5,
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationtestimonial",
+  "pk": 6,
+  "fields": {
+    "name": "Élodie P.",
+    "role": "Créatrice de contenu",
+    "quote": "Ma plus grande claque. J'utilisais l'IA comme un jouet, maintenant c'est mon assistant business.",
+    "stars": 5,
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationfaq",
+  "pk": 1,
+  "fields": {
+    "question": "Je suis débutant(e) avec l'IA, c'est pour moi ?",
+    "answer": "Oui. On part de zéro, sans code, sans jargon, avec des exercices et des prompts prêts à l'emploi.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationfaq",
+  "pk": 2,
+  "fields": {
+    "question": "Combien de temps par jour ?",
+    "answer": "En 20-30 minutes par jour, vous avancez à un rythme efficace. Les modules sont courts et conçus pour aller droit au but.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationfaq",
+  "pk": 3,
+  "fields": {
+    "question": "Je dois payer ChatGPT Plus ou Gemini Pro ?",
+    "answer": "Non. Toutes les applications fonctionnent avec les versions gratuites de ChatGPT/Gemini.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationfaq",
+  "pk": 4,
+  "fields": {
+    "question": "Il y a un abonnement ?",
+    "answer": "Non. Paiement unique de 49,90 euros. Vous accédez à la formation à vie, y compris les mises à jour.",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationfaq",
+  "pk": 5,
+  "fields": {
+    "question": "Et si je n'ai pas encore d'idée business ?",
+    "answer": "La formation marche à outiller et à objectifs. Même indécis(e), tu gagnes en efficacité.",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationwhatyougetcard",
+  "pk": 1,
+  "fields": {
+    "number": "1",
+    "title": "30 modules courts & actionnables",
+    "description": "Objectif précis + exemples + prompts à copier-coller. Tu peux suivre jour par jour ou à ton rythme.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationwhatyougetcard",
+  "pk": 2,
+  "fields": {
+    "number": "2",
+    "title": "Boîte à outils IA organisée",
+    "description": "Prompts, checklists, modèles et templates rangés pour retrouver vite ce qui marche et le réutiliser.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.formationwhatyougetcard",
+  "pk": 3,
+  "fields": {
+    "number": "3",
+    "title": "Plan d'action (90 jours)",
+    "description": "Tu termines avec une roadmap pour continuer : contenus, leads, ventes, automatisations, sans dispersion.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "cms.blogpagecontent",
+  "pk": 1,
+  "fields": {
+    "title": "Blog IA Français",
+    "description": "Explorez gratuitement notre blog IA en français. Découvrez les dernières actualités, tutoriels détaillés, analyses et conseils pratiques.",
+    "empty_state_text": "Aucun article trouvé pour cette catégorie.",
+    "meta_title": "Blog - L'IA en Français | ChatGPT.fr",
+    "meta_description": "Visitez notre blog : actualités IA, tutoriels, analyses et conseils pour maîtriser l'intelligence artificielle."
+  }
+},
+{
+  "model": "cms.partnerspagecontent",
+  "pk": 1,
+  "fields": {
+    "badge_text": "Offres exclusives",
+    "title": "Nos Partenaires",
+    "description": "Profitez d'offres et réductions exclusives grâce à nos partenaires premium.",
+    "stats_partners_label": "Partenaires premium",
+    "stats_discount_label": "De réduction",
+    "stats_users_label": "Utilisateurs satisfaits",
+    "bottom_cta_title": "Devenez partenaire",
+    "bottom_cta_description": "Vous êtes un éditeur d'outil IA ? Rejoignez notre réseau de partenaires et touchez des milliers d'utilisateurs qualifiés.",
+    "bottom_cta_button_label": "Contactez-nous",
+    "meta_title": "ChatGPT.fr - Partenaires | Offres & Réductions Exclusives",
+    "meta_description": "Profitez de réductions exclusives grâce à nos partenaires premium."
+  }
+},
+{
+  "model": "cms.alternativespagecontent",
+  "pk": 1,
+  "fields": {
+    "badge_text": "Alternatives spécialisées",
+    "title": "Alternatives ChatGPT",
+    "description": "Découvrez les alternatives à ChatGPT spécialisés par domaine. Chaque outil est optimisé pour un usage spécifique.",
+    "cta_title": "Vous ne trouvez pas ce que vous cherchez ?",
+    "cta_description": "Explorez notre bibliothèque complète de plus de 1500 outils IA",
+    "cta_button_label": "Explorer tous les outils",
+    "meta_title": "Alternatives ChatGPT - Outils IA Spécialisés | ChatGPT.fr",
+    "meta_description": "Découvrez les alternatives à ChatGPT : outils IA spécialisés par domaine."
+  }
+},
+{
+  "model": "cms.iafinderpagecontent",
+  "pk": 1,
+  "fields": {
+    "title": "IA Finder : bibliothèque d'outils IA en français",
+    "description": "Comparez, filtrez et choisissez parmi des outils IA (texte, image, audio, code, design, e-commerce...).",
+    "meta_title": "IA Finder - Explorez les meilleurs outils IA",
+    "meta_description": "Comparez, filtrez et choisissez parmi 123+ outils IA en français."
+  }
+}
+]

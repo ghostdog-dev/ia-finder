@@ -1,0 +1,33 @@
+# Django & REST Framework
+Django==6.0.1
+python-dotenv==1.0.1
+djangorestframework==3.15.2
+django-cors-headers==4.6.0
+django-allauth==65.4.0
+django-axes==7.0.0
+PyJWT==2.10.1
+
+# Traitement d'images
+Pillow==11.0.0
+pillow-avif-plugin==1.5.0
+
+# SDK IA (xAI / Grok)
+xai-sdk==1.0.0
+pydantic==2.10.4
+
+# Production - serveur WSGI
+gunicorn==23.0.0
+whitenoise==6.8.2
+
+# Production - PostgreSQL
+psycopg2-binary==2.9.10
+
+# Production - Google Cloud Storage
+django-storages[google]==1.14.4
+google-cloud-storage==2.18.2
+
+# Paiements - Stripe
+stripe==11.4.1
+
+# Emails - Brevo (ex-Sendinblue)
+sib-api-v3-sdk==7.6.0

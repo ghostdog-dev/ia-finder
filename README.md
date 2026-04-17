@@ -240,3 +240,7 @@ python manage.py shell
 # Créer un superuser
 python manage.py createsuperuser
 ```
+
+## Licence
+
+Ce code est mis à disposition à des fins de consultation et de démonstration uniquement. Toute copie, modification, redistribution ou réutilisation est interdite. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
